@@ -482,4 +482,57 @@ footer p {
     .exam-image-card img {
         max-height: 70vh;
     }
+
+    .project-page {
+    min-height: 90vh;
+    background: black;
+}
+
+.project-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    align-items: start;
+}
+
+.project-image-card {
+    background: black;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid black;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.project-image-card h2 {
+    margin-bottom: 15px;
+    color: gray;
+}
+
+.project-image-card img {
+    max-width: 100%;
+    max-height: 75vh;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .project-images {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .project-image-card {
+        padding: 10px;
+    }
+
+    .project-image-card img {
+        max-height: 70vh;
+    }
+}
 }
